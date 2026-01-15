@@ -1,4 +1,5 @@
 #!/bin/bash
+# Copyright 2025 András Biricz. Licensed under the Apache License, Version 2.0.
 
 # Define the path prefix
 PATH_PREFIX=*SPECIFY_PATH* # ssd project home path actually

@@ -1,3 +1,5 @@
+# Copyright 2025 András Biricz. Licensed under the Apache License, Version 2.0.
+
 import numpy as np
 import os
 import argparse

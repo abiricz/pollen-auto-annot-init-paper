@@ -1,4 +1,5 @@
 #!/bin/bash
+# Copyright 2025 András Biricz. Licensed under the Apache License, Version 2.0.
 
 # Group all one-shot annotations into one coco json to train a corrector network, global settings:
 

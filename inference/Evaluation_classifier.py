@@ -1,3 +1,5 @@
+# Copyright 2025 András Biricz. Licensed under the Apache License, Version 2.0.
+
 # Restrict CPU usage to specific threads
 import os
 os.environ["OMP_NUM_THREADS"] = "1"

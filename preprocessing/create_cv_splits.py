@@ -1,3 +1,5 @@
+# Copyright 2025 András Biricz. Licensed under the Apache License, Version 2.0.
+
 import os
 import json
 import numpy as np

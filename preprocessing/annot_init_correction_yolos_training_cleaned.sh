@@ -1,4 +1,5 @@
 #!/bin/bash
+# Copyright 2025 András Biricz. Licensed under the Apache License, Version 2.0.
 # one-shot correcter training, global settings:
 
 # Define the array of sizes to inspect

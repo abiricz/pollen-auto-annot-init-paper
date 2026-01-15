@@ -1,3 +1,5 @@
+# Copyright 2025 András Biricz. Licensed under the Apache License, Version 2.0.
+
 import torch
 from torch.utils.data import DataLoader
 TORCH_VERSION = ".".join(torch.__version__.split(".")[:2])

@@ -1,3 +1,5 @@
+# Copyright 2025 András Biricz. Licensed under the Apache License, Version 2.0.
+
 import os
 os.environ["OMP_NUM_THREADS"] = "1"
 os.environ["OPENBLAS_NUM_THREADS"] = "1"

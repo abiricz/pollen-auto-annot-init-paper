@@ -1,4 +1,5 @@
 #!/bin/bash
+# Copyright 2025 András Biricz. Licensed under the Apache License, Version 2.0.
 
 # Define the array of sizes to inspect
 sizes=(518 672 896 1036 1120 1344 1554)
